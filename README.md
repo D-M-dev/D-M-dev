@@ -1,4 +1,4 @@
-# Hello, I'm jupik_the_dev, also known as Taco 👋
+# Hello, I'm jupik_the_dev, mainly known as Taco 
 
 ## About me 
 I'm a Programmer,developer and mainly nerd, I work with luau, python, TypeScript/js, and many other languages.
